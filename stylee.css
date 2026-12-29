@@ -1,0 +1,233 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVpDh2P20eFwdv7t1CsYs3dC2p9utbfK462reUgXcxtQ&s=10");
+background-size: cover;
+background-attachment: fixed;
+background-position: center;
+  color: #3b232e;
+  text-align: center;
+  padding: 40px 16px;
+  min-height: 100vh;
+}
+
+h1 {
+  font-size: 2.2rem;
+  color: #1e40af;
+  margin-bottom: 8px;
+}
+
+h1 + p {
+  font-size: 1.05rem;
+  color: #2563eb;
+  margin-bottom: 28px;
+}
+
+h2 {
+  font-size: 1.4rem;
+  color: #1e40af;
+  margin-bottom: 14px;
+}
+
+h2 ~ p {
+  max-width: 380px;
+  margin: 10px auto;
+  padding: 12px 16px;
+  background-color: #ffffff;
+  border: 1px solid #f7c6d4;
+  border-radius: 10px;
+  font-size: 1rem;
+  font-weight: 500;
+  box-shadow: 0 3px 8px rgba(184, 29, 78, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+h2 ~ p:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(184, 29, 78, 0.14);
+}
+
+button {
+  margin-top: 24px;
+  padding: 12px 28px;
+  background-color: #2563eb;
+  color: #ffffff;
+  border: none;
+  border-radius: 999px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(214, 40, 40, 0.3);
+  transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+button:hover {
+  background-color: #2563eb;
+  transform: scale(1.03);
+}
+
+button ~ p {
+  background: none;
+  border: none;
+  box-shadow: none;
+  padding: 4px 0;
+  margin: 8px auto 0;
+  font-size: 0.9rem;
+  color: #6e4555;
+}
+
+button ~ p:hover {
+  transform: none;
+  box-shadow: none;
+}
+
+button + p {
+  margin-top: 22px;
+  font-weight: 600;
+  color: #1a44ba;
+}
+nav {
+  background: #1e40af;
+  padding: 15px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 0 0 15px 15px;
+}
+.logo {
+  color: white;
+  font-size: 22px;
+}
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  margin-left: 20px;
+}
+.product img {
+  opacity: 0.8;
+}
+.product img:hover {
+  opacity: 1;
+}
+
+.products{
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 20px;
+  padding: 20px;
+}
+.product{
+  background: white;
+  border-radius: 15px;
+  overflow: hidden;
+  padding-bottom: 10px;
+}
+
+.gift-img{
+  width: 100% !important;
+  height: 250px !important;
+  object-fit: contain !important;
+  display: block !important;
+}
+h1 + p{
+  font-size: 22px;
+  font-weight: bold;
+}
+h2{
+  font-size: 30px;
+}
+h2{
+  text-align: center;
+  font-weight: 800;
+  font-size: 34px;
+  margin-left: 0;
+  padding-left: 0;
+}
+.hero{padding:40px 20px}
+.hero h1{font-size:48px}
+.hero p{font-size:22px}
+.hero button{background:#102b98;color:white;border:none;padding:12px 25px;border-radius:25px;font-size:18px}
+.product{
+  background: transparent !important;
+  padding: 0 !important;
+  box-shadow: none !important;
+  border: none !important;
+}
+.gift-img{
+  width: 100% !important;
+  display: block;
+}
+.product p{
+  color: white !important;
+  font-weight: bold;
+}
+.products{
+  display: flex !important;
+  flex-wrap: wrap !important;
+  justify-content: center !important;
+  gap: 15px !important;
+  padding: 10px !important;
+}
+.product{
+  width: 45% !important;
+  max-width: 300px !important;
+  text-align: center !important;
+}
+.product p{
+  color: black !important;
+  background: white !important;
+  padding: 5px 12px !important;
+  border-radius: 20px !important;
+  display: inline-block !important;
+}
+.product p{
+  display: block !important;
+  width: 100% !important;
+  background: white !important;
+  color: black !important;
+  border-radius: 0px !important;
+  padding: 10px 0px !important;
+  text-align: center !important;
+  font-weight: bold !important;
+  margin: 0 !important;
+}
+.product img{
+  width: 100% !important;
+  height: 200px !important;
+  object-fit: cover !important;
+}
+.product{
+  width: 30% !important;
+}
+.product{
+  background: white !important;
+  border-radius: 15px !important;
+  overflow: hidden !important;
+  padding-bottom: 10px !important;
+  text-align: center !important;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1) !important;
+}
+.product img{
+  width: 100% !important;
+  height: 200px !important;
+  object-fit: cover !important;
+}
+.product h3, .product p{
+  background: white !important;
+}
+#about, #contact{
+  width: 100% !important;
+  display: block !important;
+  background: white !important;
+  text-align: center !important;
+  padding: 20px !important;
+}
+.products{
+  align-items: stretch !important;
+}
