@@ -6,7 +6,7 @@
 
 body {
   font-family: "Segoe UI", Arial, sans-serif;
-  background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVpDh2P20eFwdv7t1CsYs3dC2p9utbfK462reUgXcxtQ&s=10");
+  background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYJXY32paRqmC0HP9cqm_AyI755RwfUhaC-t0iCBkQKg&s=10");
 background-size: cover;
 background-attachment: fixed;
 background-position: center;
@@ -109,11 +109,16 @@ nav a {
   font-weight: bold;
   margin-left: 20px;
 }
-.product img {
-  opacity: 0.8;
-}
-.product img:hover {
+.product img{
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 8px;
   opacity: 1;
+}
+.product img:hover{
+  opacity: 1;
+  filter: brightness(1.15) contrast(1.15);
 }
 
 .products{
